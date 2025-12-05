@@ -1,0 +1,12 @@
+EC_NS.py is the main program code.
+Shuiwennian_jisuan.py calculates annual water demand for different hydrological years.
+nianneibili_jisuan.py calculates monthly agricultural irrigation water usage.
+Data_input.py is the data input code.
+Model_est1004.py is the optimization model modeling code.
+Res_analyze.py is the comprehensive evaluation code for optimization solution sets.
+Data_export.py is the code for exporting optimization results.
+
+Hydrological station runoff.xlsx contains data related to natural runoff calculations.
+Irrigation program.xlsx contains irrigation system data for major regions.
+nongguan_nianneibili.xlsx contains intra-annual distribution data for agricultural irrigation in major regions.
+Planning water demand.xlsx contains the projected water demand.
